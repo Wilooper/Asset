@@ -1,0 +1,46 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "bansos": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Bansos Gateway",
+      "options": {
+        "baseURL": "https://bansos.gratis/v1",
+        "apiKey": "{env:BANSOS_API_KEY}"
+      },
+      "models": {
+        "claude-fable-5.2": {
+          "name": "Claude Fable 5.2"
+        },
+        "claude-opus-5.5": {
+          "name": "Claude Opus 5.5"
+        },
+        "gpt-6.2-astra": {
+          "name": "GPT-6.2 Astra"
+        },
+        "gpt-6.2-sol": {
+          "name": "GPT-6.2 Sol"
+        },
+        "gemini-4-carbon": {
+          "name": "Gemini 4 Carbon"
+        },
+        "deepseek-v4.1-flash-1017": {
+          "name": "DeepSeek V4.1 Flash 1017"
+        },
+        "qwen4-max": {
+          "name": "Qwen4 Max"
+        },
+        "glm-5.4": {
+          "name": "GLM-5.4"
+        },
+        "kimi-k3.1-pro": {
+          "name": "Kimi K3.1 Pro"
+        },
+        "minimax-m4": {
+          "name": "MiniMax M4"
+        }
+      }
+    }
+  },
+  "model": "bansos/claude-fable-5.2"
+}
